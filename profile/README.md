@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Imagem abaixo precisa ser trocada depois - ![Logo](images/logo.png) -->
-# ECHO
+# Echo Engine Company
 ### Software House & Consultoria
 
 **Transformamos ideias em soluções digitais.**
